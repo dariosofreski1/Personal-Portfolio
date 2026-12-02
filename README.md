@@ -1,16 +1,88 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Personal Portfolio
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+A modern, responsive personal portfolio website designed
+to showcase my projects, technical skills, experience
+and journey as a software developer.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project is currently under active development as
+I explore modern frontend development, component-based
+architecture and responsive web design using React.
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React — Component-based user interfaces
+- JavaScript — Application logic and interactivity
+- Tailwind CSS — Styling and responsive design
+- Vite — Development environment and build tooling
+- Lucide React — Interface icons
+
+## Development Progress
+
+### Phase 1 — Project Setup & Navigation
+
+- [x] Initialize React project with Vite
+- [x] Configure Tailwind CSS
+- [x] Establish a custom design system
+- [x] Configure absolute import paths
+- [x] Develop responsive desktop navigation
+- [x] Implement interactive mobile navigation
+- [x] Create reusable Button component
+- [x] Implement glassmorphism styling
+- [x] Create custom CSS animations
+
+### Phase 2 — Portfolio Sections
+
+- [ ] Hero section
+- [ ] About me section
+- [ ] Technical skills showcase
+- [ ] Projects section
+- [ ] Testimonials section
+- [ ] Contact section
+- [ ] Footer
+
+### Phase 3 — Future Improvements
+
+- [ ] Personal development blog
+- [ ] Accessibility improvements
+- [ ] Performance optimization
+- [ ] Cross-device testing
+- [ ] Production deployment
+
+## Key Concepts Explored
+
+- React functional components
+- Props and reusable components
+- State management with useState
+- Conditional rendering
+- Dynamic rendering with map()
+- Responsive design principles
+- Custom CSS variables and animations
+- Modular project architecture
+
+## Getting Started
+
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev
+
+## Development Status
+
+Work in progress. This repository will be updated
+as new features and improvements are implemented.
+
+## Author
+
+Dario Sofreski
+Computer Science Student | Aspiring Software Engineer/Web Developer
