@@ -29,7 +29,7 @@ export const Navbar = () => {
             </div>
 
             <div className="hidden md:block">
-                <Button size="sm">Contact Me</Button>
+                <Button size="sm" className="hover:cursor-pointer">Contact Me</Button>
                 </div>
 
                 {/* za telefon kopche */}
